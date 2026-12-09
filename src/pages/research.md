@@ -25,7 +25,7 @@ A weekly research group led by Bai-Ling Wang at ANU, with his student Zizheng Ya
 ## Honours thesis
 
 <p class="work-title">Chromatic Kirwan Theory</p>
-<p class="work-meta">BSc (Honours) thesis, Australian National University, Jul 2025 – Oct 2026 · Supervisor: Brett Parker · Mark available on 3 December 2026 · <a href="/files/thesis/chromatic-kirwan-theory.pdf">PDF</a></p>
+<p class="work-meta">BSc (Honours) thesis, Australian National University, Jul 2025 – Oct 2026 · Supervisor: Brett Parker · Mark: 85/100 (High Distinction) · <a href="/files/thesis/chromatic-kirwan-theory.pdf">PDF</a></p>
 
 Its last chapter grew into the preprint above.
 
